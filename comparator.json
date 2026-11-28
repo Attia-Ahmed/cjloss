@@ -1,0 +1,12 @@
+{
+  "challenge_module": "CJLOSS.Challenge",
+  "solution_module": "CJLOSS.Solution",
+  "theorem_names": [
+    "CJLOSS.almost_no_above_critical_density"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

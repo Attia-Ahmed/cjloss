@@ -1,0 +1,97 @@
+version: "v0.4"
+
+project:
+  name: "Coster–Joux–LaMacchia–Odlyzko–Schnorr–Stern: the improved low-density attack fails above density 1/c₀′"
+  description: >-
+    Coster, Joux, LaMacchia, Odlyzko, Schnorr and Stern (1992, Theorem 3.1) replace the last row
+    of the Lagarias–Odlyzko lattice by (½, …, ½, N s), so that the planted vector (e − ½, 0) has
+    squared norm n/4 for every 0/1 vector e, and show that a lattice oracle almost always solves
+    subset sum below density 1/c₀′ ≈ 0.9408. This project proves the converse for the lattice:
+    for every density d > 1/c₀′, for almost all weights a ∈ [1, ⌊2^{n/d}⌋]ⁿ, no 0/1 vector e and
+    no scaling constant N make the planted vector a shortest nonzero vector. The proof is the
+    second-moment count of short integer relations Σ yᵢaᵢ = 0 from the Lagarias–Odlyzko
+    sharpness formalization, run at radius n/4.
+  authors:
+    - "Attia Ahmed"
+  responsible_maintainers:
+    - "Attia Ahmed"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Improved low-density subset sum algorithms"
+    authors:
+      - "M. J. Coster"
+      - "A. Joux"
+      - "B. A. LaMacchia"
+      - "A. M. Odlyzko"
+      - "C.-P. Schnorr"
+      - "J. Stern"
+    id: "doi:10.1007/BF01201999"
+    type: "article"
+    location: "Computational Complexity 2 (1992); §3: lattice L′, Theorem 3.1, (3.1)–(3.8), δ(u), c₀′ = 1.0628…"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Defines the lattice L′ and the constant c₀′ and proves the "almost always" direction for
+      densities below 1/c₀′ (with a case split on |t − 2s|). That direction is not formalized here.
+
+related_formalizations:
+  - title: "Lagarias–Odlyzko sharpness (LagariasOdlyzko/Solution.lean, commit 47c6249)"
+    authors:
+      - "Attia Ahmed"
+    relationship: "builds-on"
+    note: >-
+      LagariasOdlyzko/Solution.lean is included unchanged. CJLOSS/Solution.lean imports it and
+      reuses its local limit theorem, type-class counts and second-moment estimates.
+
+classification:
+  arxiv:
+    - "math.NT"
+    - "cs.CR"
+  msc2020:
+    - "11H06"
+    - "11Y16"
+    - "68Q25"
+    - "94A60"
+
+status:
+  scope: >-
+    The "almost no" direction for the CJLOSS lattice itself (scaled by 2 to lie in ℤⁿ × ℤ), uniform
+    in the 0/1 vector e of any weight and in the integer scaling constant, with ties counted as
+    shortest. It does not cover the two (n − 1)-dimensional instances produced by the CJLOSS case
+    split when |t − 2s| < ½ max aᵢ.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "CJLOSS.almost_no_above_critical_density"
+      file: "CJLOSS/Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+
+fidelity:
+  divergences: >-
+    The lattice is 2L′ ⊆ ℤⁿ × ℤ instead of L′ ⊆ (½ℤ)ⁿ × ℤ, with the scaling constant ranging over
+    all integers (it stands for CJLOSS's 2N); shortest vectors correspond under scaling.
+
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: >-
+    Statement checked binder by binder against the text of CJLOSS §3; Lean kernel check, axiom
+    check, and a check that the Challenge declarations appear verbatim in the Solution.
+
+alignment:
+  namespace: "CJLOSS"
+  statements:
+    - source: "CJLOSS 1992, converse of Theorem 3.1 for the lattice L′"
+      lean: "CJLOSS.almost_no_above_critical_density"
+      module: "CJLOSS.Solution"
+      status: "proved"
