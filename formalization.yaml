@@ -72,6 +72,7 @@ related_formalizations:
   - title: "Lagarias–Odlyzko sharpness (LagariasOdlyzko/Solution.lean, commit 47c6249)"
     authors:
       - "Attia Ahmed"
+    id: "https://github.com/Attia-Ahmed/lagarias-odlyzko/tree/47c624930254b6fb0a1261506bc6c5e28b3c6622"
     relationship: "builds-on"
     note: >-
       LagariasOdlyzko/Solution.lean is included unchanged. CJLOSS/Solution.lean imports it and
