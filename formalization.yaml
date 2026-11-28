@@ -59,7 +59,7 @@ sources:
     authors:
       - "Attia Ahmed"
     type: "original-proof"
-    relationship: "formalizes"
+    relationship: "other"
     author_endorsement: "n/a"
     note: >-
       The author's argument, formalized here: the second-moment count of short integer relations
