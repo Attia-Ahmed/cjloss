@@ -55,6 +55,18 @@ sources:
     note: >-
       The u = 0 member of the shift family. CJLOSS.Family.lagariasOdlyzko_of_family derives the
       statement of LagariasOdlyzko.almost_no_above_critical_density from Theorem F.
+  - title: "Second-moment proof that shift-embedding lattice attacks fail above the critical density"
+    authors:
+      - "Attia Ahmed"
+    type: "original-proof"
+    relationship: "formalizes"
+    author_endorsement: "n/a"
+    note: >-
+      The author's argument, formalized here: the second-moment count of short integer relations
+      Σ yᵢaᵢ = 0 from one type class at the saddle point of the theta function (the method of the
+      Lagarias–Odlyzko sharpness proof), run at a general radius ωn, which gives CJLOSS Theorem 1′
+      (ω = ¼) and Theorem F for every real shift and scaling; Theorem F′ adds an e^{−2δn} tail bound on
+      the 0/1 vectors close to a given shift. No earlier proof of these statements was found.
 
 related_formalizations:
   - title: "Lagarias–Odlyzko sharpness (LagariasOdlyzko/Solution.lean, commit 47c6249)"
