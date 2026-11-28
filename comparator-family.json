@@ -1,0 +1,12 @@
+{
+  "challenge_module": "CJLOSS.FamilyChallenge",
+  "solution_module": "CJLOSS.Family",
+  "theorem_names": [
+    "CJLOSS.Family.almost_no_above_critical_density"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
