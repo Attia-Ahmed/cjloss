@@ -7,6 +7,9 @@ subset sum algorithms" (Comput. Complexity 2 (1992)), Theorem 3.1, for their lat
 vector `(e − ½, 0)` a shortest nonzero vector of `L′(a, ∑ eᵢaᵢ)`. Here
 `c₀′ = inf_{s>0} (log₂ θ(s) + s/(4 ln 2)) = 1.0628…`.
 
+The companion result for the original Lagarias–Odlyzko lattice is in A. Ahmed, Cryptology ePrint
+Archive, Paper 2026/3090, https://eprint.iacr.org/2026/3090.
+
 - `CJLOSS/Challenge.lean`: the definitions and the statement (with `sorry`).
 - `CJLOSS/Solution.lean`: the proof. Main steps: `PaperResults.hfam_of_leaves_omega` (the second-moment
   family at radius `ω n`, here `ω = 1/4`), `PaperResults.theorem1'` (w.h.p. a nonzero relation
