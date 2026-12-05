@@ -17,9 +17,11 @@ project:
     ‖e − u‖² ≥ (ω − δ)n, the planted vector (e − u, 0) has at least 2·2^{(c(ω) − 1/d − ε)n}
     strictly shorter nonzero vectors.
   authors:
-    - "Attia Ahmed"
+    - name: "Attia Ahmed"
+      orcid: "0009-0000-1970-1374"
   responsible_maintainers:
-    - "Attia Ahmed"
+    - name: "Attia Ahmed"
+      orcid: "0009-0000-1970-1374"
   license: "Apache-2.0"
 
 sources:
@@ -57,7 +59,8 @@ sources:
       statement of LagariasOdlyzko.almost_no_above_critical_density from Theorem F.
   - title: "Second-moment proof that shift-embedding lattice attacks fail above the critical density"
     authors:
-      - "Attia Ahmed"
+      - name: "Attia Ahmed"
+        orcid: "0009-0000-1970-1374"
     type: "original-proof"
     relationship: "other"
     author_endorsement: "n/a"
