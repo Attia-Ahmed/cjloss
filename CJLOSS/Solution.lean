@@ -497,7 +497,7 @@ end HfamOmega
 section Theorem1'Proof
 
 open Classical in
-/-- **Note 08, Theorem 1′** (relation form). Fix `d > 1/c(1/4) = 0.9408…`. For every `D > 0` and
+/-- **Theorem 1′** (relation form). Fix `d > 1/c(1/4) = 0.9408…`. For every `D > 0` and
 `η > 0`, for all large `n` and all `B` with `2^{n/D} ≤ B ≤ 2^{n/d}`, at most `η Bⁿ` of the weight
 vectors `a ∈ [1, B]ⁿ` have no nonzero `y ∈ ℤⁿ` with `∑ yᵢ = 0`, `∑ yᵢ aᵢ = 0` and `4 ∑ yᵢ² < n`. -/
 theorem theorem1' (d : ℝ) (hd : 1 / cjC0 < d) :
